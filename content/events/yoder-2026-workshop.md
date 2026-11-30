@@ -3,7 +3,7 @@ title: "Agents, Patterns and Modeling in the Age of AI — Workshop with Joseph 
 date: 2026-11-18
 dateLabel: "November 30, 2026"
 tag: "Workshop"
-image: "/img/events/yoder-workshop-2026.svg"
+image: "/img/events/yoder-workshop-2026.webp"
 summary: "A one-day workshop with Joseph Yoder and Kyle Brown on agentic systems, cloud architecture patterns and domain modeling in the age of AI — November 30, 2026, CIn/UFPE, Recife."
 ---
 
