@@ -66,6 +66,7 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
     <p>The series culminates in a detailed case study investigating the <strong>generalization boundaries of AI-based vulnerability detection</strong>. Through carefully controlled experiments involving vulnerable and patched code pairs, we examine how CodeBERT and Qwen2.5-Coder behave under shifts in vulnerability patterns, software projects, and time. We explore how calibrated embedding geometry can expose unfamiliar inputs, characterize degradation in detection reliability, and explain characteristics of false positives.</p>
     <p>Ultimately, the lecture series aims to bridge practical AI-based vulnerability detection with a deeper understanding of <strong>when, why, and how learned models fail to generalize</strong>.</p>
     <p><em>Acknowledgement:</em> The material for the lecture series was prepared jointly with Konstantin Ievtushenko (SoftLang Team), also drawing from his recently completed MSc thesis. The final study on the generalization boundaries in AI-based vulnerability detection is available as a preprint: <a href="https://arxiv.org/abs/2610.14296">arXiv:2610.14296</a> (Konstantin Ievtushenko, Ralf Lämmel, and Jan Jürjens; under review).</p>
+    <p><strong>Lecture material:</strong> <a href="https://cloud.uni-koblenz.de/s/AALD6q4yMMsBqsq" target="_blank" rel="noopener">shared folder with slides and resources (University of Koblenz cloud)</a></p>
   </details>
   <details class="lecturer-abstract">
     <summary>Bio</summary>
