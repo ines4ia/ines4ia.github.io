@@ -747,6 +747,10 @@ section { padding: 80px 0; }
 .prose .lecturer-pending { margin: 8px 0 0; font-size: 14px; font-style: italic; }
 .prose .lecturer-talk + .lecturer-pending { padding-left: 20px; }
 .prose .lecturer-abstract { margin: 6px 0 0 20px; }
+.prose .lecturer-material { margin: 6px 0 0 20px; font-size: 15px; }
+.prose .lecturer-material a { font-weight: 500; color: var(--brand); }
+.prose .lecturer-material a::before { content: "\2197\00a0"; }
+.prose .lecturer-material span { color: var(--text-dark-muted); font-size: 14px; }
 .prose .lecturer-abstract summary {
   cursor: pointer;
   display: inline-block;
@@ -814,6 +818,10 @@ section { padding: 80px 0; }
 .talk-dialog-pending { margin: 8px 0 0; font-size: 14px; font-style: italic; color: var(--text-dark-muted); }
 .talk-dialog-abstract { margin: 10px 0 0; font-size: 15px; line-height: 1.7; }
 .talk-dialog-abstract a { color: var(--brand); }
+.talk-dialog-material { margin: 14px 0 0; font-size: 15px; }
+.talk-dialog-material a { font-weight: 500; color: var(--brand); }
+.talk-dialog-material a::before { content: "\2197\00a0"; }
+.talk-dialog-material span { color: var(--text-dark-muted); font-size: 14px; }
 @media (max-width: 600px) { .talk-dialog { padding: 24px 18px 18px; } }
 
 /* ─── News list (inner page) ─────────────────────────────────────────── */

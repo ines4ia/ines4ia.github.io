@@ -66,8 +66,8 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
     <p>The series culminates in a detailed case study investigating the <strong>generalization boundaries of AI-based vulnerability detection</strong>. Through carefully controlled experiments involving vulnerable and patched code pairs, we examine how CodeBERT and Qwen2.5-Coder behave under shifts in vulnerability patterns, software projects, and time. We explore how calibrated embedding geometry can expose unfamiliar inputs, characterize degradation in detection reliability, and explain characteristics of false positives.</p>
     <p>Ultimately, the lecture series aims to bridge practical AI-based vulnerability detection with a deeper understanding of <strong>when, why, and how learned models fail to generalize</strong>.</p>
     <p><em>Acknowledgement:</em> The material for the lecture series was prepared jointly with Konstantin Ievtushenko (SoftLang Team), also drawing from his recently completed MSc thesis. The final study on the generalization boundaries in AI-based vulnerability detection is available as a preprint: <a href="https://arxiv.org/abs/2610.14296">arXiv:2610.14296</a> (Konstantin Ievtushenko, Ralf Lämmel, and Jan Jürjens; under review).</p>
-    <p><strong>Lecture material:</strong> <a href="https://cloud.uni-koblenz.de/s/AALD6q4yMMsBqsq" target="_blank" rel="noopener">shared folder with slides and resources (University of Koblenz cloud)</a></p>
   </details>
+  <p class="lecturer-material"><a href="https://cloud.uni-koblenz.de/s/AALD6q4yMMsBqsq" target="_blank" rel="noopener">Lecture material</a> <span>(slides and resources, University of Koblenz cloud)</span></p>
   <details class="lecturer-abstract">
     <summary>Bio</summary>
     <p>Ralf Lämmel is Professor of Computer Science at the University of Koblenz, Germany, where he leads the Software Languages research group. His research focuses on software language engineering, program transformation, reverse and re-engineering, program comprehension, and model-driven engineering, and more recently on knowledge graphs, ontologies, and the use of AI in software engineering. He has held research and engineering positions at Facebook (Meta), Microsoft, Vrije Universiteit Amsterdam, CWI (the Netherlands), the University of L'Aquila, and the University of Rostock. He is a co-founder of the Software Language Engineering (SLE) conference and the GTTSE summer school series, and the author of <em>Software Languages: Syntax, Semantics, and Metaprogramming</em> (Springer, 2018), a Choice Outstanding Academic Title in 2019.</p>
@@ -225,6 +225,8 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
         d.querySelectorAll('p').forEach(function (p) { add('p', 'talk-dialog-abstract', p.innerHTML, true); });
       });
       if (!body.querySelector('.talk-dialog-abstract')) add('p', 'talk-dialog-pending', 'Abstract to be announced.');
+      var material = card.querySelector('.lecturer-material');
+      if (material) add('p', 'talk-dialog-material', material.innerHTML, true);
       dlg.showModal();
       dlg.scrollTop = 0;
     });
