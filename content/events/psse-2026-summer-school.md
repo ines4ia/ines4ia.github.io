@@ -10,6 +10,10 @@ summary: "AI-Driven Software Engineering: Challenges and Opportunities — Decem
 ---
 
 <div class="notice" id="boat-tour">
+  <div class="notice-qr">
+    <a href="https://forms.gle/H1fDabyrWiHdsgqi8" target="_blank" rel="noopener"><img src="/img/events/boat-tour-confirmation-qr.png" alt="QR code for the boat tour confirmation form" width="132" height="132"></a>
+    <p><strong>Please confirm</strong> your participation:<br><a href="https://forms.gle/H1fDabyrWiHdsgqi8" target="_blank" rel="noopener">open the form</a></p>
+  </div>
   <p class="notice-label">Important · Boat Tour, Wednesday, Dec 9</p>
   <p class="notice-lead"><strong>Meet at 08:00 · the boat leaves at 09:00.</strong> The earlier we board, the better, so please be on time.</p>
   <div class="notice-cols">
