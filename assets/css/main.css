@@ -841,6 +841,7 @@ section { padding: 80px 0; }
 .prose .schedule .s-talk    { background: #fff8e1; }
 .prose .schedule .s-social  { background: #e0f7fa; }
 .prose .schedule .s-special { background: var(--brand-light); }
+.prose .schedule .s-split { display: block; margin: 8px 12px; border-top: 1px dashed var(--light-border); }
 .prose .schedule .s-tba     { background: var(--light-bg); color: var(--text-dark-muted); font-weight: 400; font-style: italic; }
 .prose .schedule .s-break td { background: var(--light-bg); color: var(--text-dark-muted); font-weight: 400; font-style: italic; padding: 6px 8px; }
 

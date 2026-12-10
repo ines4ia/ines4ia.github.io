@@ -156,6 +156,8 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
 <p class="schedule-note">This is a <strong>preliminary schedule</strong> and may still change. Click a lecturer’s name to see the talk abstract. We welcome feedback from participants — please write to <a href="mailto:psse_2026@cin.ufpe.br">psse_2026@cin.ufpe.br</a>.</p>
 
 <div class="schedule-wrap">
+<p class="schedule-note"><strong>Update (Thursday, Dec 10):</strong> the morning slot of Gustavo Soares (09:00–10:30) is now dedicated to student short talks; his lecture moves to 14:00–15:00, sharing the afternoon slot with Bogdan Vasilescu (13:30–14:00). All other sessions are unchanged.</p>
+
 <table class="schedule">
 <thead>
 <tr><th scope="col">Time</th><th scope="col">Mon, Dec 7</th><th scope="col">Tue, Dec 8</th><th scope="col">Wed, Dec 9</th><th scope="col">Thu, Dec 10</th><th scope="col">Fri, Dec 11</th></tr>
@@ -166,7 +168,7 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
   <td class="s-special">Opening<span class="s-kind">09:00–09:30</span></td>
   <td class="s-lecture" rowspan="2"><a class="s-link" href="#lecturer-lammel" data-lecturer="lecturer-lammel">Ralf Lämmel</a><span class="s-kind">Lecture<span class="s-time">09:00–10:00</span></span></td>
   <td class="s-social" rowspan="6">Social Event<span class="s-kind"><a class="s-link" href="#boat-tour">Boat Tour</a><span class="s-time">Meet 08:00 · boat 09:00–12:00</span></span></td>
-  <td class="s-lecture" rowspan="3"><a class="s-link" href="#lecturer-soares" data-lecturer="lecturer-soares">Gustavo Soares</a><span class="s-kind">Lecture<span class="s-time">09:00–10:30</span></span></td>
+  <td class="s-special" rowspan="3">Student short talks<span class="s-kind">09:00–10:30</span></td>
   <td class="s-handson" rowspan="2"><a class="s-link" href="#lecturer-soares" data-lecturer="lecturer-soares">Gustavo Soares</a><span class="s-kind">Hands-on<span class="s-time">09:00–10:00</span></span></td>
 </tr>
 <tr>
@@ -196,7 +198,7 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
   <td class="s-lecture"><a class="s-link" href="#lecturer-lammel" data-lecturer="lecturer-lammel">Ralf Lämmel</a><span class="s-kind">Lecture</span></td>
   <td class="s-lecture"><a class="s-link" href="#lecturer-vasilescu" data-lecturer="lecturer-vasilescu">Bogdan Vasilescu</a><span class="s-kind">Lecture</span></td>
   <td class="s-lecture"><a class="s-link" href="#lecturer-monperrus" data-lecturer="lecturer-monperrus">Martin Monperrus</a><span class="s-kind">Lecture</span></td>
-  <td class="s-lecture"><a class="s-link" href="#lecturer-vasilescu" data-lecturer="lecturer-vasilescu">Bogdan Vasilescu</a><span class="s-kind">Lecture</span></td>
+  <td class="s-lecture s-split-cell"><a class="s-link" href="#lecturer-vasilescu" data-lecturer="lecturer-vasilescu">Bogdan Vasilescu</a><span class="s-kind">Lecture<span class="s-time">13:30–14:00</span></span><span class="s-split"></span><a class="s-link" href="#lecturer-soares" data-lecturer="lecturer-soares">Gustavo Soares</a><span class="s-kind">Lecture<span class="s-time">14:00–15:00</span></span></td>
   <td class="s-tba" rowspan="4">Free afternoon<span class="s-kind">Optional return to Recife</span></td>
 </tr>
 <tr class="s-break"><th scope="row">15:00–15:30</th><td colspan="4">Coffee Break</td></tr>
