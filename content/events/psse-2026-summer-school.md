@@ -9,34 +9,6 @@ image: "/img/events/summer-school-2026.svg"
 summary: "AI-Driven Software Engineering: Challenges and Opportunities — December 7–11, 2026, Japaratinga, Alagoas, Brazil."
 ---
 
-<div class="notice" id="boat-tour">
-  <div class="notice-qr">
-    <a href="https://forms.gle/H1fDabyrWiHdsgqi8" target="_blank" rel="noopener"><img src="/img/events/boat-tour-confirmation-qr.png" alt="QR code for the boat tour confirmation form" width="132" height="132"></a>
-    <p><strong>Please confirm</strong> your participation:<br><a href="https://forms.gle/H1fDabyrWiHdsgqi8" target="_blank" rel="noopener">open the form</a></p>
-  </div>
-  <p class="notice-label">Important · Boat Tour, Wednesday, Dec 9</p>
-  <p class="notice-lead"><strong>Meet at 08:00 · the boat leaves at 09:00.</strong> The earlier we board, the better, so please be on time.</p>
-  <div class="notice-cols">
-    <div>
-      <p class="notice-head">Itinerary</p>
-      <ol>
-        <li><strong>Natural pool:</strong> our first stop, where we stay for about 60 minutes.</li>
-        <li><strong>Restaurant stop:</strong> a break to rehydrate with water, coconut water, juice, and more.</li>
-        <li><strong>Back to the boat</strong> and return to the hotel (around 12:00, before lunch).</li>
-      </ol>
-    </div>
-    <div>
-      <p class="notice-head">What to bring</p>
-      <ul>
-        <li>Water</li>
-        <li>Sunscreen</li>
-        <li>A cap or hat, and a shirt with UV protection</li>
-        <li>Comfortable sandals</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
 ## Overview
 
 The **Third Pernambuco Summer School on Software Engineering (AI×SE 2026)** is a five-day intensive school bringing together leading researchers and practitioners to explore the rapidly evolving intersection between Artificial Intelligence and Software Engineering. The school welcomes **academic researchers, PhD and MSc students, and industry practitioners** who are interested in understanding and shaping how AI is transforming software engineering practice and research.
@@ -167,7 +139,7 @@ AI is fundamentally reshaping how software is conceived, built, tested, and main
   <th scope="row">09:00</th>
   <td class="s-special">Opening<span class="s-kind">09:00–09:30</span></td>
   <td class="s-lecture" rowspan="2"><a class="s-link" href="#lecturer-lammel" data-lecturer="lecturer-lammel">Ralf Lämmel</a><span class="s-kind">Lecture<span class="s-time">09:00–10:00</span></span></td>
-  <td class="s-social" rowspan="6">Social Event<span class="s-kind"><a class="s-link" href="#boat-tour">Boat Tour</a><span class="s-time">Meet 08:00 · boat 09:00–12:00</span></span></td>
+  <td class="s-social" rowspan="6">Social Event<span class="s-kind">Boat Tour<span class="s-time">Meet 08:00 · boat 09:00–12:00</span></span></td>
   <td class="s-special" rowspan="3">Student short talks<span class="s-kind">09:00–10:30</span></td>
   <td class="s-handson" rowspan="2"><a class="s-link" href="#lecturer-soares" data-lecturer="lecturer-soares">Gustavo Soares</a><span class="s-kind">Hands-on<span class="s-time">09:00–10:00</span></span></td>
 </tr>
